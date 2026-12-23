@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A prefix whose two extensions both have mass zero gets zero, and the prefix of the certain string gets one. Two extensions both of mass one are excluded by normalization and nonnegativity.",
+      "clause": "threeTimePredictabilityImpliesPrefixPredictability",
+      "conclusion": "Every entry of the prefix table is zero or one, which is Equation 12 and hence Pred2 for the first two settings.",
+      "definitions": "Validity is nonnegativity with total one. Perfect predictability of a table means every value is zero or one, which gives Equation 10 for the full table and Equation 8 for the prefix table.",
+      "dependencies": "Only Mathlib finite sums over binary products and real order are used. The file elaborates with Lean 4.35.0 and the pinned Mathlib without messages.",
+      "hypotheses": "Validity and Pred3 of the full table, and the entrywise identity of Equation 11 between the prefix table and the sum of the full table over the third outcome, which is how the paper uses induction.",
+      "nonvacuity": "The point mass at the string plus, plus, minus together with the prefix table concentrated at plus, plus satisfies all hypotheses.",
+      "quantifiers": "Universal over every real table on three binary outcomes and every real table on two binary outcomes, matching arbitrary outcomes and settings, with the third setting chosen freely as in the proof on page 4.",
+      "scope_and_credit": "The clause covers Proposition III.1 entirely. Carli, Melegari and Solinas state and prove it on page 4, so the form proved-in-source with a written-proof reference to that page is correct.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "79e5ced20e97bc0969f15d3b29cbf94502d911bcfaaa065ad8aa1e97f3049ccd",
+  "repository": "lean4human/L4H-20261223-070738-390A-ThreeTimePredictabilityImpliesPrefixPredictability",
+  "reviewer_operation": "site-review-jQujozGE8ZudrWP2gwLk_CZR6KHELuCRGhL4tK7FUGI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Proposition III.1 has one implication, from Pred3 to Pred2 under induction, proved through Equations 11 and 12. The clause takes the full table, Pred3 for it and the induction identity of Equation 11, and concludes the zero-or-one property of Equation 12 for every prefix, so the proposition is covered at each triple of settings and hence for all settings.",
+  "source_digest": "3e43307312bb20612817ff26405d414d9fbeaa7316118aa2eac3fb6a4cd4c218",
+  "target_id": "proposition"
+}
