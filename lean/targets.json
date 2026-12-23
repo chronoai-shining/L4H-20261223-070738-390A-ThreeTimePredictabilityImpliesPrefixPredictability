@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "312668871f3d5731f5af3618e7b3885342c982ce6d1412c5369ff813ba400ba5",
-      "source": {
-        "revision": "c4664f571ba6cf804ebf14d62ca4a192656cd5f2",
-        "path": "README.md",
-        "sha256": "3e43307312bb20612817ff26405d414d9fbeaa7316118aa2eac3fb6a4cd4c218",
-        "authors": [
-          "Francesco Carli",
-          "Dario Melegari",
-          "Paolo Solinas"
-        ],
-        "locator": "Page 4, Section III.B, Proposition III.1, Equations 11 and 12",
-        "prior_credit": "Carli, Melegari and Solinas state and prove Proposition III.1. The proof uses induction to identify the prefix distribution. The present finite proof uses the equivalent unique certain string property."
-      },
       "reading": {
         "en": {
           "statement": "If the complete three-time binary distribution is normalized and perfectly predictable, and induction identifies the earlier pair distribution with its marginal over the third outcome, then each earlier pair probability is zero or one.",
@@ -37,7 +23,45 @@
           "title": "归纳原则下三时刻可预测性推出前两时刻可预测性",
           "value": "将原文的有限概率表与一致性假设精确形式化，并独立核验证明。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All eight possible certain strings and all four prefix outcomes are included.",
+        "correspondence": {
+          "conclusion": "If the complete three-time binary distribution is normalized and perfectly predictable, and induction identifies the earlier pair distribution with its marginal over the third outcome, then each earlier pair probability is zero or one.",
+          "correspondence": "The target uses precisely the first and second measurements as in Equations 11 and 12. It represents the induction assumption with an equality for every prefix, for arbitrary fixed measurement settings.",
+          "definitions": "The full three-time table is nonnegative and normalized. The first-two-time table agrees entrywise with the sum of the full table over the last binary outcome. The perfect predictability hypothesis is imposed on every full outcome string.",
+          "hypotheses": "The full three-time table is nonnegative and normalized. The first-two-time table agrees entrywise with the sum of the full table over the last binary outcome. The perfect predictability hypothesis is imposed on every full outcome string.",
+          "reviewer": "site-review-jQujozGE8ZudrWP2gwLk_CZR6KHELuCRGhL4tK7FUGI",
+          "scope": "Page 4, Section III.B, Proposition III.1, Equations 11 and 12",
+          "source_statement": "If the complete three-time binary distribution is normalized and perfectly predictable, and induction identifies the earlier pair distribution with its marginal over the third outcome, then each earlier pair probability is zero or one."
+        },
+        "dependencies": "Finite sums of real nonnegative probabilities, elementary algebra, and binary outcomes in Mathlib.",
+        "domains": "The full three-time table is nonnegative and normalized. The first-two-time table agrees entrywise with the sum of the full table over the last binary outcome. The perfect predictability hypothesis is imposed on every full outcome string.",
+        "evidence": {
+          "audit_sha256": "1b8a01c784efd4f23e25c5d91a256fa9671c1ac7356931e8dfc8f8b0cea7897d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "79e5ced20e97bc0969f15d3b29cbf94502d911bcfaaa065ad8aa1e97f3049ccd"
+        },
+        "nonvacuity": "Concentrate the three-time probability at any binary string and the earlier pair probability at its prefix.",
+        "preparer": "site-publication-c4664f571ba6cf804ebf14d62ca4a192656cd5f2",
+        "reviewer": "site-review-jQujozGE8ZudrWP2gwLk_CZR6KHELuCRGhL4tK7FUGI",
+        "source_sha256": "3e43307312bb20612817ff26405d414d9fbeaa7316118aa2eac3fb6a4cd4c218",
+        "target_digest": "312668871f3d5731f5af3618e7b3885342c982ce6d1412c5369ff813ba400ba5"
+      },
+      "source": {
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 4, Section III.B, Proposition III.1, Equations 11 and 12",
+        "path": "README.md",
+        "prior_credit": "Carli, Melegari and Solinas state and prove Proposition III.1. The proof uses induction to identify the prefix distribution. The present finite proof uses the equivalent unique certain string property.",
+        "revision": "c4664f571ba6cf804ebf14d62ca4a192656cd5f2",
+        "sha256": "3e43307312bb20612817ff26405d414d9fbeaa7316118aa2eac3fb6a4cd4c218"
+      },
+      "state": "ready",
+      "target_digest": "312668871f3d5731f5af3618e7b3885342c982ce6d1412c5369ff813ba400ba5"
     }
   }
 }
