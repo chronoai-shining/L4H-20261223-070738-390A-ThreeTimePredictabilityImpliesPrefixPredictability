@@ -9,5 +9,35 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-070738-390A-ThreeTimePredictabilityImpliesPrefixPredictability",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "312668871f3d5731f5af3618e7b3885342c982ce6d1412c5369ff813ba400ba5",
+      "source": {
+        "revision": "c4664f571ba6cf804ebf14d62ca4a192656cd5f2",
+        "path": "README.md",
+        "sha256": "3e43307312bb20612817ff26405d414d9fbeaa7316118aa2eac3fb6a4cd4c218",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 4, Section III.B, Proposition III.1, Equations 11 and 12",
+        "prior_credit": "Carli, Melegari and Solinas state and prove Proposition III.1. The proof uses induction to identify the prefix distribution. The present finite proof uses the equivalent unique certain string property."
+      },
+      "reading": {
+        "en": {
+          "statement": "If the complete three-time binary distribution is normalized and perfectly predictable, and induction identifies the earlier pair distribution with its marginal over the third outcome, then each earlier pair probability is zero or one.",
+          "title": "Three-time predictability implies prefix two-time predictability under induction",
+          "value": "Induction makes the earlier pair probabilities the corresponding marginal of the full sequence. A single certain full string has a single certain prefix, giving exactly the zero or one property."
+        },
+        "zh": {
+          "statement": "若完整三时刻二元分布归一且完全可预测，并且归纳原则将前两个时刻的分布识别为对第三时刻结果求和的边缘分布，则每个前两时刻概率均为零或一。",
+          "title": "归纳原则下三时刻可预测性推出前两时刻可预测性",
+          "value": "将原文的有限概率表与一致性假设精确形式化，并独立核验证明。"
+        }
+      }
+    }
+  }
 }
